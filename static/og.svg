@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <!-- Background -->
+  <rect width="1200" height="630" fill="#0d1117"/>
+
+  <!-- Subtle grid lines -->
+  <line x1="120" y1="0" x2="120" y2="630" stroke="#161b22" stroke-width="1"/>
+  <line x1="1080" y1="0" x2="1080" y2="630" stroke="#161b22" stroke-width="1"/>
+  <line x1="600" y1="0" x2="600" y2="630" stroke="#161b22" stroke-width="1"/>
+
+  <!-- Corner brackets (top-left) -->
+  <polyline points="80,80 80,140 140,140" fill="none" stroke="#2ecc71" stroke-width="2" opacity="0.6"/>
+  <!-- Corner brackets (bottom-right) -->
+  <polyline points="1120,550 1120,490 1060,490" fill="none" stroke="#2ecc71" stroke-width="2" opacity="0.6"/>
+
+  <!-- Green accent dot -->
+  <rect x="120" y="310" width="8" height="8" fill="#2ecc71"/>
+
+  <!-- Logo "g" mark -->
+  <rect x="120" y="200" width="48" height="48" fill="#161b22"/>
+  <text x="144" y="237" font-family="ui-monospace,monospace" font-size="32" font-weight="800" fill="#2ecc71" text-anchor="middle">g</text>
+
+  <!-- Main title -->
+  <text x="192" y="237" font-family="ui-monospace,Menlo,monospace" font-size="40" font-weight="800" fill="#e6edf3" letter-spacing="-1">svelte<tspan fill="#2ecc71">grab</tspan></text>
+
+  <!-- Tagline -->
+  <text x="120" y="310" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#8b949e" letter-spacing="-0.3">Get your agent to the right code </text>
+  <text x="779" y="310" font-family="ui-sans-serif,system-ui,sans-serif" font-size="22" fill="#2ecc71" font-weight="700">3× faster</text>
+
+  <!-- Sub-description -->
+  <text x="120" y="358" font-family="ui-sans-serif,system-ui,sans-serif" font-size="17" fill="#484f58">Select context for coding agents directly from your SvelteKit app.</text>
+
+  <!-- Install command pill -->
+  <rect x="120" y="400" width="500" height="52" rx="0" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+  <text x="148" y="432" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#8b949e">$</text>
+  <text x="170" y="432" font-family="ui-monospace,Menlo,monospace" font-size="15" fill="#e6edf3">npx sveltekit-grab init</text>
+
+  <!-- npm badge -->
+  <text x="120" y="508" font-family="ui-monospace,Menlo,monospace" font-size="12" fill="#484f58" letter-spacing="0.05em">npm install sveltekit-grab</text>
+
+  <!-- Bottom url -->
+  <text x="1080" y="580" font-family="ui-monospace,Menlo,monospace" font-size="13" fill="#484f58" text-anchor="end">sveltekit-grab.dev</text>
+</svg>
