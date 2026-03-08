@@ -2,21 +2,28 @@
   "name": "sveltekit-grab-web",
   "version": "0.0.1",
   "devDependencies": {
-    "@sveltejs/adapter-cloudflare": "^5",
+    "@sveltejs/adapter-cloudflare": "^7.2.6",
     "@sveltejs/kit": "^2",
     "@sveltejs/vite-plugin-svelte": "^5",
     "svelte": "^5",
     "svelte-check": "^4",
     "sveltekit-grab": "^0.1.10",
     "typescript": "^5",
-    "vite": "^6"
+    "vite": "^6",
+    "wrangler": "^4.63.0"
   },
   "private": true,
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "preview": "vite preview",
-    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+    "preview": "bun run build && wrangler dev",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "gen": "wrangler types",
+    "deploy": "bun run build && wrangler deploy",
+    "cf-typegen": "wrangler types"
   },
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "wrangler": "^4.71.0"
+  }
 }
