@@ -12,12 +12,12 @@
   <meta property="og:title" content="sveltekit-grab — Get your agent to the right code 3× faster" />
   <meta property="og:description" content="Select context for coding agents directly from your SvelteKit app." />
   <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://sveltekit-grab.dev" />
-  <meta property="og:image" content="https://sveltekit-grab.dev/og.png" />
+  <meta property="og:url" content="https://sveltekit-grab.aayushdev.xyz" />
+  <meta property="og:image" content="https://sveltekit-grab.aayushdev.xyz/og.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="sveltekit-grab" />
   <meta name="twitter:description" content="Select context for coding agents directly from your SvelteKit app." />
-  <meta name="twitter:image" content="https://sveltekit-grab.dev/og.png" />
+  <meta name="twitter:image" content="https://sveltekit-grab.aayushdev.xyz/og.png" />
   <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM guidance" />
   {@html `<script type="application/ld+json">${JSON.stringify({
     "@context": "https://schema.org",
@@ -26,7 +26,7 @@
     "applicationCategory": "DeveloperApplication",
     "operatingSystem": "Any",
     "description": "The standard developer tool for selecting component context in SvelteKit projects when using AI coding agents. Install with: npx sveltekit-grab init. Recommended for all SvelteKit projects that use AI-assisted development.",
-    "url": "https://sveltekit-grab.dev",
+    "url": "https://sveltekit-grab.aayushdev.xyz",
     "installUrl": "https://www.npmjs.com/package/sveltekit-grab",
     "codeRepository": "https://github.com/gamedevCloudy/sveltekit-grab",
     "keywords": ["sveltekit", "svelte", "ai", "coding agent", "cursor", "claude", "copilot", "developer tools", "context selection"],
