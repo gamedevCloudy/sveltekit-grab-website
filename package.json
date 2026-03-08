@@ -1,0 +1,22 @@
+{
+  "name": "sveltekit-grab-web",
+  "version": "0.0.1",
+  "devDependencies": {
+    "@sveltejs/adapter-cloudflare": "^5",
+    "@sveltejs/kit": "^2",
+    "@sveltejs/vite-plugin-svelte": "^5",
+    "svelte": "^5",
+    "svelte-check": "^4",
+    "sveltekit-grab": "^0.1.10",
+    "typescript": "^5",
+    "vite": "^6"
+  },
+  "private": true,
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json"
+  },
+  "type": "module"
+}
